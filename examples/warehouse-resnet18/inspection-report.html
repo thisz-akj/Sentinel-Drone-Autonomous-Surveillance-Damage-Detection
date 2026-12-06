@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Warehouse inspection findings</title><style>
+body {margin:0;background:#edf0ee;color:#182923;font:16px/1.5 system-ui,sans-serif}
+header {background:#102c24;color:#f3f8f4;padding:2.5rem max(5vw,1rem)}
+h1 {font-size:clamp(1.75rem,4vw,3.1rem);line-height:1.08;margin:0 0 1rem}
+h2 {font-size:1.25rem;margin:.25rem 0}
+header p {margin:.3rem 0;color:#d4e5db}
+main {max-width:1100px;margin:auto;padding:1.5rem max(4vw,1rem)}
+section {display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+article {background:white;border:1px solid #c9d7ce;border-radius:10px;padding:1rem}
+article p {margin:.55rem 0}
+img {display:block;width:100%;height:auto;border-radius:5px}
+a {color:#005e50}
+.note {color:#41554b;margin-top:1.5rem}
+</style></head><body><header>
+<h1>Warehouse inspection findings</h1><p>Completed with AprilTag landing</p><p class="metric">5.9 cm from pad center at touchdown</p>
+</header><main><section><article><h2>Panel 01</h2><p>No candidate</p></article><article><h2>Panel 02</h2><p>Repeat detection review required</p><img src="evidence/panel_02.jpg" alt="Rust mask on panel_02"><p><strong>Location</strong> 2.51, -2.48, 2.61 m ENU</p><p><strong>Mask area</strong> 3.4% of surveyed region</p><p><strong>Signal</strong> color fallback</p><p><a href="frames/0000000167000000000.jpg">Open original evidence</a></p></article><article><h2>Panel 03</h2><p>Repeat detection review required</p><img src="evidence/panel_03.jpg" alt="Rust mask on panel_03"><p><strong>Location</strong> 2.51, -0.12, 2.27 m ENU</p><p><strong>Mask area</strong> 19.3% of surveyed region</p><p><strong>Signal</strong> ml</p><p><a href="frames/0000000177668000000.jpg">Open original evidence</a></p></article></section>
+<p class="note">Simulation run. Candidate findings require inspector review.
+Coordinates use the launch-pad survey and PX4 estimates. The camera evaluates the central
+region of each panel. Orange marks the model mask and gold marks a separate rust-color candidate.</p>
+<a href="ml_findings.json">Download the structured report</a>
+</main></body></html>

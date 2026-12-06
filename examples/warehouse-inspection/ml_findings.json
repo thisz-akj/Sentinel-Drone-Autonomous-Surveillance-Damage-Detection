@@ -1,0 +1,62 @@
+{
+  "mission_completed": true,
+  "measurement_frame": "warehouse_ENU_m",
+  "localization": "PX4 estimate aligned to surveyed launch pad",
+  "panels": [
+    {
+      "panel_id": "panel_01",
+      "status": "no_candidate"
+    },
+    {
+      "panel_id": "panel_02",
+      "status": "repeat_detection_review_required",
+      "location_enu_m": [
+        2.509,
+        -2.487,
+        2.658
+      ],
+      "mask_fraction": 0.0357,
+      "method": "color_fallback",
+      "evidence_sim_ns": 40836000000,
+      "evidence": "frames/0000000040836000000.jpg",
+      "annotated_evidence": "evidence/panel_02.jpg",
+      "evidence_time_gap_ms": 0.0,
+      "simulator_localization_check_m": 0.057
+    },
+    {
+      "panel_id": "panel_03",
+      "status": "repeat_detection_review_required",
+      "location_enu_m": [
+        2.509,
+        -0.021,
+        2.304
+      ],
+      "mask_fraction": 0.1446,
+      "method": "ml",
+      "evidence_sim_ns": 52500000000,
+      "evidence": "frames/0000000052500000000.jpg",
+      "annotated_evidence": "evidence/panel_03.jpg",
+      "evidence_time_gap_ms": 0.0,
+      "simulator_localization_check_m": 0.039
+    }
+  ],
+  "landing_score": {
+    "start": {
+      "horizontal_error_m": 0.0,
+      "heading_error_deg": 0.0
+    },
+    "touchdown": {
+      "horizontal_error_m": 0.0275,
+      "heading_error_deg": 0.03
+    },
+    "settled": {
+      "horizontal_error_m": 0.0276,
+      "heading_error_deg": 0.03
+    },
+    "airborne_seconds": 53.55,
+    "touchdown_pose_gap_ms": 0.0,
+    "offboard_seen": true,
+    "disarmed_after_touchdown": true,
+    "failsafe_seen": false
+  }
+}

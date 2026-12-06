@@ -1,0 +1,9 @@
+{
+  "architecture": "resnet18_u_net",
+  "input_size": 224,
+  "threshold": 0.5,
+  "selected_epoch": 18,
+  "parameters": 3057329,
+  "training_data": "https://doi.org/10.5281/zenodo.11235637",
+  "pretraining": "torchvision ResNet18 ImageNet1K V1, stages through layer3"
+}

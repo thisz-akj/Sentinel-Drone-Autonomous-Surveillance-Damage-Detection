@@ -1,0 +1,200 @@
+{
+  "samples": {
+    "train": 75,
+    "validation": 15,
+    "test": 15
+  },
+  "seed": 89,
+  "selection": {
+    "epoch": 18,
+    "loss": 0.48261404037475586,
+    "validation_iou": 0.8527913545376397,
+    "threshold": 0.5
+  },
+  "test": {
+    "ml": {
+      "iou": 0.7794227630293205,
+      "precision": 0.851799926022265,
+      "recall": 0.9017001174672544,
+      "f1": 0.8760400049085777
+    },
+    "color": {
+      "iou": 0.47343213706145076,
+      "precision": 0.5231615196622973,
+      "recall": 0.8327923103156459,
+      "f1": 0.642624964059279
+    },
+    "cpu_ms_median": 32.099621999805095,
+    "cpu_ms_p95": 36.06445019831881
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.131064587831497,
+      "validation_iou": 0.6901537923376354,
+      "threshold": 0.55
+    },
+    {
+      "epoch": 2,
+      "loss": 0.9677586674690246,
+      "validation_iou": 0.6852994349366431,
+      "threshold": 0.7
+    },
+    {
+      "epoch": 3,
+      "loss": 0.89865443110466,
+      "validation_iou": 0.670397103040333,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8218285918235779,
+      "validation_iou": 0.8194366346103013,
+      "threshold": 0.6
+    },
+    {
+      "epoch": 5,
+      "loss": 0.7806846857070923,
+      "validation_iou": 0.5401498642469277,
+      "threshold": 0.45
+    },
+    {
+      "epoch": 6,
+      "loss": 0.7470487356185913,
+      "validation_iou": 0.76824939373704,
+      "threshold": 0.75
+    },
+    {
+      "epoch": 7,
+      "loss": 0.6830650985240936,
+      "validation_iou": 0.8151174229039129,
+      "threshold": 0.55
+    },
+    {
+      "epoch": 8,
+      "loss": 0.6969047605991363,
+      "validation_iou": 0.6506729906422254,
+      "threshold": 0.4
+    },
+    {
+      "epoch": 9,
+      "loss": 0.6242518484592438,
+      "validation_iou": 0.8270458364473302,
+      "threshold": 0.55
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5922982037067414,
+      "validation_iou": 0.8353084272846285,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 11,
+      "loss": 0.5792562127113342,
+      "validation_iou": 0.8079287253583257,
+      "threshold": 0.45
+    },
+    {
+      "epoch": 12,
+      "loss": 0.4909478843212128,
+      "validation_iou": 0.8153812772950964,
+      "threshold": 0.6
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5357681214809418,
+      "validation_iou": 0.8234950573254506,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 14,
+      "loss": 0.5537683606147766,
+      "validation_iou": 0.830758039670616,
+      "threshold": 0.7
+    },
+    {
+      "epoch": 15,
+      "loss": 0.5797099113464356,
+      "validation_iou": 0.8359178328038221,
+      "threshold": 0.6
+    },
+    {
+      "epoch": 16,
+      "loss": 0.43265063166618345,
+      "validation_iou": 0.8009646196029203,
+      "threshold": 0.55
+    },
+    {
+      "epoch": 17,
+      "loss": 0.450598680973053,
+      "validation_iou": 0.8316330418547941,
+      "threshold": 0.7
+    },
+    {
+      "epoch": 18,
+      "loss": 0.48261404037475586,
+      "validation_iou": 0.8527913545376397,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 19,
+      "loss": 0.45320061445236204,
+      "validation_iou": 0.8377385696053311,
+      "threshold": 0.65
+    },
+    {
+      "epoch": 20,
+      "loss": 0.3909994542598724,
+      "validation_iou": 0.8184293412264724,
+      "threshold": 0.65
+    },
+    {
+      "epoch": 21,
+      "loss": 0.3877307116985321,
+      "validation_iou": 0.823565923550406,
+      "threshold": 0.55
+    },
+    {
+      "epoch": 22,
+      "loss": 0.40618855953216554,
+      "validation_iou": 0.8293946676038412,
+      "threshold": 0.65
+    },
+    {
+      "epoch": 23,
+      "loss": 0.36169513463974,
+      "validation_iou": 0.8359306701128891,
+      "threshold": 0.6
+    },
+    {
+      "epoch": 24,
+      "loss": 0.41641507744789125,
+      "validation_iou": 0.8296398693900898,
+      "threshold": 0.75
+    },
+    {
+      "epoch": 25,
+      "loss": 0.33355550169944764,
+      "validation_iou": 0.834168015608163,
+      "threshold": 0.65
+    },
+    {
+      "epoch": 26,
+      "loss": 0.34632883667945863,
+      "validation_iou": 0.8362376823772057,
+      "threshold": 0.6
+    },
+    {
+      "epoch": 27,
+      "loss": 0.3552322030067444,
+      "validation_iou": 0.8361763175357939,
+      "threshold": 0.6
+    },
+    {
+      "epoch": 28,
+      "loss": 0.4546632707118988,
+      "validation_iou": 0.8358858286476699,
+      "threshold": 0.55
+    }
+  ]
+}

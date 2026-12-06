@@ -1,0 +1,42 @@
+{
+  "rust-segmentation": {
+    "panel_01": {
+      "frames_evaluated": 23,
+      "candidate_frames": 0,
+      "median_mask_fraction": 0.0,
+      "area_threshold": 0.02
+    },
+    "panel_02": {
+      "frames_evaluated": 24,
+      "candidate_frames": 0,
+      "median_mask_fraction": 0.0,
+      "area_threshold": 0.02
+    },
+    "panel_03": {
+      "frames_evaluated": 24,
+      "candidate_frames": 24,
+      "median_mask_fraction": 0.15152311754565792,
+      "area_threshold": 0.02
+    }
+  },
+  "rust-resnet18": {
+    "panel_01": {
+      "frames_evaluated": 23,
+      "candidate_frames": 0,
+      "median_mask_fraction": 0.0,
+      "area_threshold": 0.02
+    },
+    "panel_02": {
+      "frames_evaluated": 24,
+      "candidate_frames": 0,
+      "median_mask_fraction": 0.006678138990090525,
+      "area_threshold": 0.02
+    },
+    "panel_03": {
+      "frames_evaluated": 24,
+      "candidate_frames": 24,
+      "median_mask_fraction": 0.2198806472597717,
+      "area_threshold": 0.02
+    }
+  }
+}

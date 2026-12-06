@@ -1,0 +1,4 @@
+/external/
+/.venv/
+/logs/
+__pycache__/

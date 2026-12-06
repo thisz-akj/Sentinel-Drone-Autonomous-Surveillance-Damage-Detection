@@ -1,0 +1,8 @@
+{
+  "architecture": "compact_u_net",
+  "input_size": 224,
+  "threshold": 0.6,
+  "selected_epoch": 9,
+  "parameters": 57365,
+  "training_data": "https://doi.org/10.5281/zenodo.11235637"
+}

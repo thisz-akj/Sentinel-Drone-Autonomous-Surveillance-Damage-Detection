@@ -1,0 +1,19 @@
+{
+  "start": {
+    "horizontal_error_m": 0.0,
+    "heading_error_deg": 0.0
+  },
+  "touchdown": {
+    "horizontal_error_m": 0.0594,
+    "heading_error_deg": -0.62
+  },
+  "settled": {
+    "horizontal_error_m": 0.0594,
+    "heading_error_deg": -0.62
+  },
+  "airborne_seconds": 53.18,
+  "touchdown_pose_gap_ms": 4.0,
+  "offboard_seen": true,
+  "disarmed_after_touchdown": true,
+  "failsafe_seen": false
+}
