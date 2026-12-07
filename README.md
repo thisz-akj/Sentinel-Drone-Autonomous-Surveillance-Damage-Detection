@@ -78,11 +78,11 @@ These images come from the recent three-tank simulation recording. The drone com
 
 The dashed line is the planned route. The green line comes from the recorded Gazebo vehicle poses and includes the inspection approaches and trip back to the launch pad.
 
-### Full seven-container map
+### Full seven-container map and planned route
 
-![Final seven-container factory layout showing TK-101 through TK-107, hall boundaries and the launch and landing pad](docs/images/final-seven-container-layout.png)
+![Planned inspection route around all seven containers with transit legs, orbit direction, survey stops and the launch and landing pad](docs/images/seven-container-planned-route.png)
 
-This overview shows the final seven-container factory layout, TK-101 through TK-107, with the outside container removed. All seven containers, the factory hall boundary, and the launch and landing pad are visible. The three-container recorded mission is shown separately above.
+The planned route launches from the pad, inspects TK-101 → TK-103 → TK-104 → TK-105 → TK-107 → TK-106 → TK-102, then returns to the pad. Blue lines and arrows show inspection orbits with eight survey stops per container, while amber lines show transit and return legs. Transit is planned at 5.7 m and inspection at 2.65 m. This is a top-down projection of the planned waypoints, not a completed flight trace. The three-container recorded mission is shown separately above.
 
 ### Visual alignment and landing
 
