@@ -9,7 +9,7 @@ segmentation network and steers around moving forklifts using lidar. It then
 returns and lands on the pad by camera. Each run produces a review report with
 the tank ID, estimated rust location, original image and annotated evidence.
 
-![Predicted rust mask on the weathered steel panel](examples/warehouse-resnet18/evidence/panel_03.jpg)
+![Sentinel Drone inspecting a rust-textured tank in the factory simulation](docs/images/inspection-flight.jpg)
 
 [Example inspection report](examples/warehouse-resnet18/inspection-report.html) ·
 [Structured findings](examples/warehouse-resnet18/ml_findings.json) ·
@@ -25,6 +25,7 @@ the tank ID, estimated rust location, original image and annotated evidence.
 ## Contents
 
 - [Key results](#key-results)
+- [Features in action](#features-in-action)
 - [How it works](#how-it-works)
 - [Repository layout](#repository-layout)
 - [Requirements](#requirements)
@@ -57,6 +58,38 @@ Comparison of segmentation methods on the held-out test split:
 | Fixed HSV threshold | 0.473 | 0.523 | 0.833 | 0.643 |
 | Compact U-Net (ONNX) | 0.509 | 0.532 | 0.924 | 0.675 |
 | ResNet-18 U-Net (ONNX) | **0.779** | **0.852** | 0.902 | **0.876** |
+
+---
+
+## Features in action
+
+These images come from the recent three-tank simulation recording. The drone completed six survey stops on TK-101, TK-103 and TK-104, returned to the pad, and landed with **2.28 cm horizontal touchdown error**.
+
+### Rust detection and obstacle perception
+
+| Rust segmentation | Lidar safety buffer |
+| --- | --- |
+| ![Live rust segmentation on TK-104 with the surveyed region and predicted mask](docs/images/rust-detection.jpg) | ![Lidar returns around the drone and the 1.11 m safety buffer](docs/images/lidar-buffer.jpg) |
+| The forward camera marks a rust candidate and records location-tagged evidence for review. | Lidar supports predictive steering during inspection. The recorded route also uses altitude-separated transit above forklift lanes. |
+
+### Recorded route following
+
+![Planned and flown routes for the three-tank mission with tank IDs and the landing pad](docs/images/recorded-route.png)
+
+The dashed line is the planned route. The green line comes from the recorded Gazebo vehicle poses and includes the inspection approaches and trip back to the launch pad.
+
+### Visual alignment and landing
+
+| Following camera | Downward AprilTag camera |
+| --- | --- |
+| ![Sentinel Drone returning above the landing pad with moving forklifts visible nearby](docs/images/return-and-landing.jpg) | ![Downward camera detecting the AprilTag and displaying the estimated pad pose](docs/images/apriltag-alignment.jpg) |
+| The following view shows the drone returning to the pad. | AprilTag pose feedback guides alignment and descent before PX4 handles touchdown and disarming. |
+
+### All five views together
+
+![Synchronized recording with the following camera, rust segmentation camera, downward camera, route map and lidar visible together](docs/images/mission-overview.jpg)
+
+The continuous recording keeps all five views visible. The new capture uses simulation timestamps, with camera frame gaps of at most 36 ms and lidar updating at its native 12 Hz. The recorded three-tank run passed its conservative clearance check. Broader moving-obstacle reliability still needs repeated testing.
 
 ---
 
