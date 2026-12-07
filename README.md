@@ -78,11 +78,11 @@ These images come from the recent three-tank simulation recording. The drone com
 
 The dashed line is the planned route. The green line comes from the recorded Gazebo vehicle poses and includes the inspection approaches and trip back to the launch pad.
 
-### Full mission map
+### Full eight-container map
 
-![Full inspection map showing hall boundaries, all three tanks, the recorded flight, AprilTag dock and reported rust candidates](docs/images/full-mission-map.png)
+![Complete eight-container layout showing TK-101 through TK-108, the factory hall boundary and launch pad](docs/images/full-mission-map.png)
 
-The full map places the recorded flight inside the factory hall and shows the three inspected tanks, AprilTag landing dock, and reported rust candidate locations. Candidate markers require review.
+This overview shows all eight containers, TK-101 through TK-108, from the saved eight-container configuration. TK-108 is outside the north hall boundary. The current demo uses the later seven-container layout after that outside container was removed. The three-container recorded mission is shown separately above.
 
 ### Visual alignment and landing
 
