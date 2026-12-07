@@ -78,6 +78,12 @@ These images come from the recent three-tank simulation recording. The drone com
 
 The dashed line is the planned route. The green line comes from the recorded Gazebo vehicle poses and includes the inspection approaches and trip back to the launch pad.
 
+### Full mission map
+
+![Full inspection map showing hall boundaries, all three tanks, the recorded flight, AprilTag dock and reported rust candidates](docs/images/full-mission-map.png)
+
+The full map places the recorded flight inside the factory hall and shows the three inspected tanks, AprilTag landing dock, and reported rust candidate locations. Candidate markers require review.
+
 ### Visual alignment and landing
 
 | Following camera | Downward AprilTag camera |
