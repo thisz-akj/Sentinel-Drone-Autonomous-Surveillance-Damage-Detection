@@ -80,7 +80,7 @@ The dashed line is the planned route. The green line comes from the recorded Gaz
 
 ### Full seven-container map
 
-![Final seven-container factory layout showing TK-101 through TK-107, hall boundaries and the launch and landing pad](docs/images/full-mission-map.png)
+![Final seven-container factory layout showing TK-101 through TK-107, hall boundaries and the launch and landing pad](docs/images/final-seven-container-layout.png)
 
 This overview shows the final seven-container factory layout, TK-101 through TK-107, with the outside container removed. All seven containers, the factory hall boundary, and the launch and landing pad are visible. The three-container recorded mission is shown separately above.
 
